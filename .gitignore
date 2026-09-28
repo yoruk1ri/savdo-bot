@@ -1,0 +1,39 @@
+# ---- Sekretlar (hech qachon repo ga yukmasin) ----
+.env
+config.local.py
+
+# ---- Ma'lumotlar bazasi ----
+savdo.db
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Virtual muhit ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Tool va muhitr sozlamalari ----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---- Loglar ----
+*.log
+logs/
