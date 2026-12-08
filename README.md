@@ -1,6 +1,6 @@
 # Savdo Bot — Minecraft Sborka Do'koni
 
-Telegram boti orqali Minecraft **sborka / plugin / mod** larini to'qshash, narx belgilash,
+Telegram boti orqali Minecraft **sborka / plugin / mod** larini sotish, narx belgilash,
 to'lovni chek orqali tasdiqlash va faylni yuklab olish tizimi.
 
 Python 3.10+ va [aiogram 3](https://docs.aiogram.dev/) asosida yozilgan, ma'lumotlar bazasi
@@ -221,6 +221,6 @@ oshiriladi. Ro'yxat bo'sh bo'lsa tekshiruv umuman o'chadi.
 
 ---
 
-## Lisenziya
+## Litsenziya
 
 MIT — batafsil uchun [LICENSE](LICENSE) faylini ko'ring.
